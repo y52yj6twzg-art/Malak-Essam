@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malak Essam — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#home" class="logo">Malak Essam<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">Portfolio — Creative &amp; Digital</p>
+      <h1>
+        Hi, I’m <span class="cherry">Malak Essam</span>.<br />
+        <em>Crafting thoughtful, minimal work.</em>
+      </h1>
+      <p class="hero-sub">
+        A minimal space showcasing my selected projects, visual ideas, and creative direction.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View Selected Work</a>
+        <a href="https://www.instagram.com/malakkk.essamm/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          Instagram ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container grid-2">
+      <div>
+        <p class="section-label">01 — About</p>
+        <h2>Less noise, more intention.</h2>
+      </div>
+      <div class="about-text">
+        <p>
+          Welcome to my portfolio. I’m Malak Essam—passionate about blending clean aesthetics with purposeful execution. Whether I’m working on visual concepts or building digital experiences, I focus on clarity, balance, and subtle details that leave an impression.
+        </p>
+        <p>
+          Replace this paragraph with a few lines about your background, what you love creating, or what you’re currently working on.
+        </p>
+        <div class="skills-list">
+          <span>Creative Direction</span>
+          <span>Design</span>
+          <span>Digital Projects</span>
+          <span>Visual Storytelling</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work" class="section work">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-label">02 — Selected Work</p>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="creative">Creative</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="design">
+          <div class="project-thumb thumb-1">
+            <span>01</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Design</span>
+            <h3>Project Title One</h3>
+            <p>A brief description of what this project is about, your role, and the outcome.</p>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="creative">
+          <div class="project-thumb thumb-2">
+            <span>02</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Creative</span>
+            <h3>Project Title Two</h3>
+            <p>A brief description of what this project is about, your role, and the outcome.</p>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="design">
+          <div class="project-thumb thumb-3">
+            <span>03</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Design</span>
+            <h3>Project Title Three</h3>
+            <p>A brief description of what this project is about, your role, and the outcome.</p>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card" data-category="creative">
+          <div class="project-thumb thumb-4">
+            <span>04</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Creative</span>
+            <h3>Project Title Four</h3>
+            <p>A brief description of what this project is about, your role, and the outcome.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container contact-inner">
+      <p class="section-label">03 — Contact</p>
+      <h2>Let’s create something <em>memorable</em>.</h2>
+      <p class="contact-sub">
+        Open for collaborations, projects, or just a quick hello. The fastest way to reach me is on Instagram.
+      </p>
+      <div class="contact-links">
+        <a href="https://www.instagram.com/malakkk.essamm/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          @malakkk.essamm ↗
+        </a>
+        <a href="mailto:your.email@example.com" class="btn btn-ghost">
+          Email Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Malak Essam. All rights reserved.</p>
+      <a href="https://www.instagram.com/malakkk.essamm/" target="_blank" rel="noopener noreferrer">
+        Instagram
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
